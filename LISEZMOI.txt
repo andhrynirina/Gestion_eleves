@@ -1,0 +1,20 @@
+GESTION DES ÉLÈVES - mode d'emploi
+
+1. Copier tout le dossier dans htdocs (XAMPP) ou www (WAMP) : ex. htdocs/gestion_eleves
+2. Démarrer Apache et MySQL.
+3. Dans phpMyAdmin (supprimer l'ancienne base "ecole" si elle existe) :
+   a) importer base.sql          (crée la base, les tables et les 15 classes)
+   b) importer eleves_exemple.sql (674 élèves fictifs, paiements, événements) - facultatif
+4. Vérifier l'utilisateur et le mot de passe MySQL dans connexion.php (root / vide par défaut).
+5. Ouvrir http://localhost/gestion_eleves/index.php
+
+Fichiers :
+- index.php          accueil : 3 derniers élèves consultés, recherche, classes avec effectif
+- classe.php         liste des élèves d'une classe + ajout / modification / suppression
+- fiche.php          fiche complète : identité, écolage, vie scolaire, fin d'année
+- connexion.php      connexion MySQL et fonctions communes
+- style.css          design et animations
+- script.js          compteurs, onglets, fenêtre d'édition
+- base.sql           structure de la base
+- eleves_exemple.sql données de test
+- demo.html          démonstration sans serveur (données en mémoire)
